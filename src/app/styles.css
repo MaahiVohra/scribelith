@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+@import '../shared/ui/tokens.css';
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
