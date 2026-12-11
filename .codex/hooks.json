@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "^apply_patch$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$(git rev-parse --show-toplevel)\"/scripts/format-edited-files.sh",
+            "statusMessage": "Running ESLint and Prettier on edited files"
+          }
+        ]
+      }
+    ]
+  }
+}
